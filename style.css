@@ -1,11 +1,9 @@
-/* Reset básico */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Fundo em verde escuro profundo */
 body {
     font-family: 'Inter', sans-serif;
     min-height: 100vh;
@@ -18,7 +16,6 @@ body {
     padding: 24px;
 }
 
-/* Container centralizado */
 .container {
     width: 100%;
     max-width: 440px;
@@ -27,7 +24,6 @@ body {
     align-items: center;
 }
 
-/* Seção do perfil */
 .profile {
     display: flex;
     flex-direction: column;
@@ -90,7 +86,6 @@ body {
     max-width: 320px;
 }
 
-/* Lista de botões */
 .links {
     width: 100%;
     display: flex;
@@ -170,7 +165,6 @@ body {
     transform: translate(2px, -2px);
 }
 
-/* Rodapé */
 .footer {
     margin-top: 40px;
     text-align: center;
@@ -184,7 +178,6 @@ body {
     color: #a7f3d0;
 }
 
-/* Animação do brilho da foto */
 @keyframes pulse-glow {
     0%, 100% {
         opacity: 0.45;
